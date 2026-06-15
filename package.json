@@ -1,0 +1,16 @@
+﻿{
+  "name": "desafio-heroi",
+  "version": "1.0.0",
+  "description": "Desafio classificador de nivel de heroi em JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "javascript",
+    "desafio",
+    "heroi"
+  ],
+  "author": "DouggCoelho",
+  "license": "MIT"
+}
